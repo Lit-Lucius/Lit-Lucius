@@ -10,9 +10,9 @@ Estudiante de Ingeniería en Ciencias de la Computación en la Universidad de Ch
 
 ## Proyectos destacados
 
-- [Momazos React](https://github.com/Lit-Lucius/Momazos-React): app web de memes en equipo; trabajé en ranking y anti-ranking, likes y vista de perfil.
+- [Momazos React](https://github.com/Lit-Lucius/Momazos-React): aplicación web para publicar, votar, comentar y moderar memes, hecha en equipo.
 - [Árboles B y Bε](https://github.com/Lit-Lucius/Tarea-2-Logs): estructuras en C++17 con simulación de I/Os y experimentos.
-- [Brainrot Smash](https://github.com/Lit-Lucius/Brainrot-Smash): juego de peleas en Godot hecho en equipo; aporté animaciones y sonido.
+- [Brainrot Smash](https://github.com/Lit-Lucius/Brainrot-Smash): juego de peleas 2D multijugador en Godot, hecho en equipo.
 - [Knight Shift (RaMaLu)](https://github.com/Lit-Lucius/RaMaLu): plataformas en Godot con cambio de gravedad, hecho en equipo.
 
 ## Contacto
