@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hola, soy Luciano Tapia
 
-<!--
-**Lit-Lucius/Lit-Lucius** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Ingeniería en Ciencias de la Computación en la Universidad de Chile. Busco una práctica afín a la carrera.
 
-Here are some ideas to get you started:
+## Tecnologías que he usado en proyectos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Lenguajes:** C++, TypeScript, JavaScript, Python, GDScript, HTML y CSS
+- **Web:** React, Node.js/Express, MongoDB (Mongoose), Django
+- **Juegos:** Godot
+
+## Proyectos destacados
+
+- [Momazos React](https://github.com/Lit-Lucius/Momazos-React): app web de memes en equipo; trabajé en ranking y anti-ranking, likes y vista de perfil.
+- [Árboles B y Bε](https://github.com/Lit-Lucius/Tarea-2-Logs): estructuras en C++17 con simulación de I/Os y experimentos.
+- [Brainrot Smash](https://github.com/Lit-Lucius/Brainrot-Smash): juego de peleas en Godot hecho en equipo; aporté animaciones y sonido.
+- [Knight Shift (RaMaLu)](https://github.com/Lit-Lucius/RaMaLu): plataformas en Godot con cambio de gravedad, hecho en equipo.
+
+## Contacto
+
+- Correo: [luciano.tapia.t@ug.uchile.cl](mailto:luciano.tapia.t@ug.uchile.cl)
+- LinkedIn: [Luciano Jesús Tapia](https://www.linkedin.com/in/luciano-jes%C3%BAs-tapia-bb2ba8290/)
